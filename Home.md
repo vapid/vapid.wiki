@@ -2,4 +2,4 @@ Vapid is an intentionally simple content management system built on the idea tha
 
 Read for more info:
 
-* [[Self-hosting]]
+* [[Self‐hosting]]
