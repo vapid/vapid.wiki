@@ -35,3 +35,7 @@ Then, you'll want to tell Vapid how to connect to your database. Open up your `p
 ```
 
 The "database" config accepts any format available to [Sequelize](http://docs.sequelizejs.com/manual/installation/usage.html#dialects).
+
+## Tutorials
+
+* [DigitalOcean](https://mallinson.ca/posts/12/vapid-on-digital-ocean) by Chris Mallinson
