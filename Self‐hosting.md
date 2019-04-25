@@ -39,3 +39,4 @@ The "database" config accepts any format available to [Sequelize](http://docs.se
 ## Tutorials
 
 * [DigitalOcean](https://mallinson.ca/posts/12/vapid-on-digital-ocean) by Chris Mallinson
+* [Heroku](https://medium.com/@thibaultmilan/vapid-hosting-on-heroku-cfe06713678d) by Thibault Milan
